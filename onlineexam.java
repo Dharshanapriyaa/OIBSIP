@@ -17,7 +17,7 @@ class OnlineExam {
     private static final Scanner sc = new Scanner(System.in);
 
     public static void main(String[] args) {
-        System.out.println("===== Welcome to Online Examination System =====");
+        System.out.println(" Welcome to Online Examination System ");
         if (!login()) {
             System.out.println("Invalid login. Exiting...");
             return;
@@ -26,7 +26,7 @@ class OnlineExam {
         List<Question> questions = loadQuestions();
         int score = conductExam(questions);
 
-        System.out.println("\n===== Exam Finished =====");
+        System.out.println("\n Exam Finished ");
         System.out.println("Your Score: " + score + " / " + questions.size());
     }
 
@@ -41,7 +41,7 @@ class OnlineExam {
         return user.equals("student") && pass.equals("oasis");
     }
 
-    // Load questions
+    
     private static List<Question> loadQuestions() {
         List<Question> list = new ArrayList<>();
         list.add(new Question("Which keyword is used to inherit a class in Java?",
@@ -74,3 +74,4 @@ class OnlineExam {
         return score;
     }
 }
+
